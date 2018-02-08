@@ -6,6 +6,7 @@ The `BehaviouralEntity` class has 3 direct subclasses:
 insertion, row deletion, row update, etc…); and
 - `CheckConstraint` because a check constraint contain an expression allowing to decide if a value for a column is valid or not. Nonetheless, a check constraint's expression can not use queries.
 
-
+The `QueryContainer` class has 3 direct subclasses
 - `StoredProcedure` which models a user-defined function;
 - `View` which, additionally to its inheritance from [ColumnsContainer](https://github.com/juliendelplanque/FAMIXNGSQL/wiki/Columns-container), inherits from `QueryContainer` as well because it contains a source code string containing the SelectQuery used to build the View.
+- `DerivedTable` which, additionally to its inheritance from [ColumnsContainer](https://github.com/juliendelplanque/FAMIXNGSQL/wiki/Columns-container), inherits from `QueryContainer` for the same reason as the view.
