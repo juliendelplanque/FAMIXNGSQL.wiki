@@ -5,6 +5,13 @@ The `ColumnsContainer` abstract class models provides a common interface for cla
 ```
 SELECT beers.name, good_breweries.name
 FROM beers, (SELECT id, name FROM breweries WHERE stars > 3) AS good_breweries
-WHERE beers.breweryId = good_breweries.id
+WHERE beers.breweryId = good_breweries.id;
 ```
 In this example, `(SELECT id, name FROM breweries WHERE stars > 3) AS breweries` is the definition of a `DerivedTable` that can be referenced with its alias `good_breweries`. The columns contained in this `DerivedTable` are `id` and `name`.
+
+It is also possible that a `DerivedTable` has no alias, for example:
+```
+SELECT beers.name
+FROM beers
+WHERE beers.id NOT IN (SELECT id FROM beers WHERE quality = 'Bad');
+```
