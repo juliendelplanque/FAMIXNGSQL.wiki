@@ -1,6 +1,6 @@
 Welcome to the FAMIXNGSQL wiki!
 
 Here you can find the documentation related to design choices made for the meta-model:
-- [Structural entities]()
-- [Behavioural entities]()
-- [References]()
+- [Structural entities](https://github.com/juliendelplanque/FAMIXNGSQL/wiki/Structural-entities)
+- [Behavioural entities](https://github.com/juliendelplanque/FAMIXNGSQL/wiki/Behavioural-entities)
+- [References](https://github.com/juliendelplanque/FAMIXNGSQL/wiki/References)
